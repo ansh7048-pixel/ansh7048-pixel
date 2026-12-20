@@ -58,3 +58,4 @@ Chhatrapati Shivaji Maharaj University, Mumbai
 - Portfolio: [ansh7048-pixel.github.io](https://ansh7048-pixel.github.io/)
 - Location: Mumbai, India
 - Open to internships and entry-level opportunities
+- LinkedIn: [linkedin.com/in/ansh-sharma-65ba8327b](https://www.linkedin.com/in/ansh-sharma-65ba8327b/)
