@@ -71,3 +71,9 @@ B.Tech, Computer Science Engineering (final year) - Chhatrapati Shivaji Maharaj 
 - LinkedIn: https://www.linkedin.com/in/ansh-sharma-65ba8327b/
 
 Open to internship opportunities in Mumbai in AI/ML, software development and IT support.
+
+## Experience
+
+**Business Development Manager — Justdial** (10 Oct 2025 – 1 Sep 2026)
+
+[Resume](SharmaAnshJainathResume.pdf)
